@@ -1,0 +1,16 @@
+{
+  "name": "va-page-flow-notes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Electron TypeScript starter for a VA page flow note taking desktop app.",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "npm run build && electron .",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.0.2",
+    "typescript": "^5.5.4"
+  }
+}
